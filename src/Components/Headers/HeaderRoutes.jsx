@@ -2,7 +2,7 @@ import React from "react";
 import Topnavbar from "./Topnavbar";
 import Navbar from "./Navbar";
 import Data from "./Data";
-import Image from "./image";
+import Image from "./Image";
 
 const HeaderRoutes = () => {
   return (
