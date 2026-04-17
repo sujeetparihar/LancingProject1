@@ -12,7 +12,7 @@ import PodcastRoutes from "./Components/DD Insights/Podcasts/PodcastRoutes.jsx";
 import CustomerStrategyRoutes from "./Components/WhatWeDo/CustomerStrategy/CustomerStrategyRoutes.jsx";
 import AdvertisingRoutes from "./Components/WhatWeDo/Advertising/AdvertisingRoutes.jsx";
 import MarketingRoutes from "./Components/WhatWeDo/Marketing.jsx/MarketingRoutes.jsx";
-import DigitalRoutes from "./Components/WhatWeDo/DigitalCommerce/digitalRoutes.jsx";
+import DigitalRoutes from "./Components/WhatWeDo/DigitalCommerce/DigitalRoutes.jsx";
 import SalesRoutes from "./Components/WhatWeDo/Sales/SalesRoutes.jsx";
 import ServiceRoutes from "./Components/WhatWeDo/Service/ServiceRoutes.jsx";
 import DigitalProductRoutes from "./Components/WhatWeDo/DigitalProduct/DigitalProductRoutes.jsx";
@@ -91,5 +91,5 @@ const router = createBrowserRouter([
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <RouterProvider router={router} />
-  </StrictMode>
+  </StrictMode>,
 );
